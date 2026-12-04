@@ -95,7 +95,7 @@ on npm; the command it installs is `tracelens`).
 | Distribution | Scope |
 |---|---|
 | npm 0.4.0 and the live demo | Current parser, browser and CLI, including `timing`, `cost`, `links` and `logs`. |
-| npm 0.3.3 and earlier (`@antonsoloviev/tracelens`) | Inspection commands only; no `timing`, `cost`, `links` or `logs`, and none of the later correctness repairs. |
+| npm 0.3.3 and earlier (under an earlier package name, now deprecated) | Inspection commands only; no `timing`, `cost`, `links` or `logs`, and none of the later correctness repairs. |
 
 The [verification of the earlier public build](docs/verification-inspection-2026-10-14.md#public-browser-deployment)
 is retained.
