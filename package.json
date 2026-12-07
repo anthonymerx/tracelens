@@ -5,13 +5,13 @@
   "type": "module",
   "author": "Anthony Mercer",
   "license": "MIT",
-  "homepage": "https://antonsoo.github.io/tracelens/",
+  "homepage": "https://anthonymerx.github.io/tracelens/",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/antonsoo/tracelens.git"
+    "url": "git+https://github.com/anthonymerx/tracelens.git"
   },
   "bugs": {
-    "url": "https://github.com/antonsoo/tracelens/issues"
+    "url": "https://github.com/anthonymerx/tracelens/issues"
   },
   "keywords": [
     "opentelemetry",

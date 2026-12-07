@@ -284,7 +284,7 @@ function buildHeader(state: AppState): HTMLElement {
         { className: 'tl-btn', 'data-focus-key': 'prices', onClick: () => openPriceDialog(state.priceTable, (table) => store.set({ priceTable: table })) },
         'Prices',
       ),
-      h('a', { className: 'tl-btn', href: 'https://github.com/antonsoo/tracelens', target: '_blank', rel: 'noreferrer' }, 'GitHub'),
+      h('a', { className: 'tl-btn', href: 'https://github.com/anthonymerx/tracelens', target: '_blank', rel: 'noreferrer' }, 'GitHub'),
       h(
         'button',
         {

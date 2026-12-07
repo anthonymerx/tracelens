@@ -5,7 +5,7 @@ inspect model calls, tool calls, token usage and estimated cost on a timeline.
 
 [![npm](https://img.shields.io/npm/v/@anthonymercer/tracelens)](https://www.npmjs.com/package/@anthonymercer/tracelens)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![Live demo](https://img.shields.io/badge/demo-antonsoo.github.io%2Ftracelens-6fd6c4)](https://antonsoo.github.io/tracelens/)
+[![Live demo](https://img.shields.io/badge/demo-anthonymerx.github.io%2Ftracelens-6fd6c4)](https://anthonymerx.github.io/tracelens/)
 
 Agent frameworks increasingly emit OpenTelemetry traces using the [GenAI
 semantic conventions](https://github.com/open-telemetry/semantic-conventions-genai)
@@ -22,7 +22,7 @@ summary — nothing leaves the browser tab.
 
 | Question | Workflow |
 |---|---|
-| What changed between two runs? | [Compare operation paths and inspect their spans](docs/comparison.md), or [open the synthetic comparison](https://antonsoo.github.io/tracelens/?example=compare). |
+| What changed between two runs? | [Compare operation paths and inspect their spans](docs/comparison.md), or [open the synthetic comparison](https://anthonymerx.github.io/tracelens/?example=compare). |
 | Why does summed work exceed elapsed time? | [Inspect overlap, gaps and exclusive intervals](docs/timing.md), with a captured loopback HTTP example. |
 | Which calls contributed to the token charge? | [Inspect per-call usage, rates, sources and exported receipts](docs/cost-accounting.md). |
 | Why do two token counters disagree? | [Inspect retained aliases and an explicitly unknown charge](studies/usage-conflicts/README.md). |
@@ -37,7 +37,7 @@ tracelens reads Zstandard-compressed JSON and declared OTLP protobuf
 files directly, including both Collector compression modes. Native captures
 retain the same clocks, links, log messages and typed values as their uncompressed
 controls; damaged or oversized replacements keep the previous report. A retained
-[5,001-span native SDK capture](https://antonsoo.github.io/tracelens/?example=collector-zstd)
+[5,001-span native SDK capture](https://anthonymerx.github.io/tracelens/?example=collector-zstd)
 opens directly in the demo; search and span downloads work after disconnecting. [Native files, offline workflows,
 checksum checks and limits](studies/zstd-collector/README.md).
 
@@ -68,14 +68,14 @@ cross-check](docs/cost-accounting.md#what-was-wrong) document that limitation.
 
 ## Live demo
 
-**[antonsoo.github.io/tracelens](https://antonsoo.github.io/tracelens/)** —
+**[anthonymerx.github.io/tracelens](https://anthonymerx.github.io/tracelens/)** —
 loads the bundled example trace, or drop in your own OTLP/JSON file. Nothing
 is uploaded; parsing happens entirely in your browser.
 
 ## Quickstart
 
 ```bash
-git clone https://github.com/antonsoo/tracelens.git
+git clone https://github.com/anthonymerx/tracelens.git
 cd tracelens
 npm install && npm run build:web   # builds the static site to dist/
 npx vite preview                   # serve it locally
@@ -399,7 +399,7 @@ from opentelemetry.sdk.trace.export import BatchSpanProcessor
 # ...export via your OTLP exporter of choice, then convert to OTLP/JSON
 ```
 
-**Open it.** Drag the file onto the [live demo](https://antonsoo.github.io/tracelens/),
+**Open it.** Drag the file onto the [live demo](https://anthonymerx.github.io/tracelens/),
 or `npx @anthonymercer/tracelens summary trace.json` for a terminal summary.
 
 ## Supported conventions
@@ -557,4 +557,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ---
 
-<sub>Part of [Officina](https://antonsoo.github.io/officina/), a set of small open-source tools by [Anthony Mercer](https://github.com/antonsoo).</sub>
+<sub>Part of [Officina](https://anthonymerx.github.io/officina/), a set of small open-source tools by [Anthony Mercer](https://github.com/anthonymerx).</sub>

@@ -500,7 +500,7 @@ explicitly rejected in that nested, project-scoped context
 (`EALLOWSCRIPTS`) — the error message says so and points at
 `package.json#allowScripts` instead. `package.json` here declares
 `"allowScripts": {"@anthonymercer/tracelens": true}`, which is read during exactly that
-step, so `npx --allow-git=root github:antonsoo/tracelens ...` builds and
+step, so `npx --allow-git=root github:anthonymerx/tracelens ...` builds and
 runs without the caller needing `--allow-scripts` at all. Verified
 end-to-end against a `git+file://` remote: `npm install -g --allow-git=root --prefix <dir> git+file:///path/to/repo.git`
 and plain `npx --yes --allow-git=root git+file:///path/to/repo.git summary trace.json`

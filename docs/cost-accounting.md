@@ -1,6 +1,6 @@
 # Inspect the token charge behind a trace
 
-Available in the [live demo](https://antonsoo.github.io/tracelens/?example=cost)
+Available in the [live demo](https://anthonymerx.github.io/tracelens/?example=cost)
 and the CLI since 0.4.0.
 [Publication verification](verification-publish-2026-10-09.md).
 
