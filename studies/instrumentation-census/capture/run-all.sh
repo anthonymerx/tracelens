@@ -17,7 +17,7 @@ WORK=$(realpath -m "${1:?usage: run-all.sh <work-dir>}")
 HERE=$(cd "$(dirname "$0")" && pwd)
 mkdir -p "$WORK"/{home,src,dl,out,venvs,logs,uvcache,npmcache}
 PATH_CLEAN="/usr/local/bin:/usr/bin:/bin:$HOME/.local/bin"
-UA="tracelens-census/0.1 (read-only research; https://github.com/antonsoo/tracelens)"
+UA="tracelens-census/0.1 (read-only research; https://github.com/anthonymerx/tracelens)"
 
 # repository -> pinned commit (tarballs from codeload.github.com)
 declare -A REPO_SHA=(
