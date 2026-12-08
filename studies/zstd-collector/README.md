@@ -43,7 +43,7 @@ This is a protocol capture, not a production agent incident.
 
 In the browser, select both compressed files together. Alternatively, use the
 `legacy/` JSON pair, or drop the [5,001-span JSON capture](load/traces.jsonl.zst)
-or [protobuf capture](load/traces.traces.otlp.zst). The [direct demo](https://antonsoo.github.io/tracelens/?example=collector-zstd)
+or [protobuf capture](load/traces.traces.otlp.zst). The [direct demo](https://anthonymerx.github.io/tracelens/?example=collector-zstd)
 and home-page sample button fetch the exact retained compressed protobuf file.
 [Four browser workflows](after/sample-browser.json) open those two entry points,
 then disconnect before finding and downloading the last SDK tool span.
